@@ -60,6 +60,7 @@
 103.106.59.59
 135.148.169.27
 135.148.55.75
+15.204.157.162
 15.204.161.115
 15.204.161.117
 15.204.162.212
@@ -75,4 +76,3 @@
 # outbound-ips-region-dal.infra.prod.koyeb.com
 # outbound-ips-region-rdu.infra.prod.koyeb.com
 # outbound-ips-region-dsm.infra.prod.koyeb.com
-216.243.220.208
